@@ -3,7 +3,7 @@ from datetime import datetime
 import pandas as pd, plotly.express as px, streamlit as st
 from fdss_engine import compute_dynamic_score_bounds, evaluate_applicant, load_rules, rank_applicants_fair
 
-st.set_page_config(page_title="Portal Informasi & Transparansi Seleksi KIP Kuliah | UNIVED", page_icon="🎓", layout="wide")
+st.set_page_config(page_title="SPK FDSS KIP KULIAH | UNIVED", page_icon="🎓", layout="wide")
 st.markdown("""<style id="app_theme">
 .stApp{background:radial-gradient(circle at top right,#ffe4e6 0%,#fdf2f2 48%,#f7e8e8 100%);}
 .block-container{padding-top:0.85rem;padding-bottom:2.5rem;max-width:1300px;}
